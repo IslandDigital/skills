@@ -1,0 +1,3 @@
+openai>=1.30.0
+# Optional upgrade for JS-heavy product pages (see README "Upgrades"):
+# playwright>=1.44.0
